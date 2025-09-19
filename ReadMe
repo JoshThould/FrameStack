@@ -1,0 +1,13 @@
+# FrameStack
+
+A modular, reusable Django blueprint for building gallery-style websites. Designed for rapid MVPs, clean architecture, and easy customization.
+
+## Features
+
+- Home, About, and Gallery pages out of the box
+- Django-powered image and gallery models
+- Responsive layout with Bootstrap (or your preferred CSS framework)
+- Admin interface for gallery/image management
+- Media upload support with local storage
+
+## Project Structure
